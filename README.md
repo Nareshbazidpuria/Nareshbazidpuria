@@ -10,7 +10,7 @@
 
 ## About Me
 
-Full Stack Engineer with 3+ years of experience building production-grade web and mobile applications. Currently working as a **Tech Lead**, driving architecture decisions, code quality, and cross-functional delivery on MERN stack projects.
+Full Stack Engineer with 4 years of experience building production-grade web and mobile applications. Currently working as a **Tech Lead**, driving architecture decisions, code quality, and cross-functional delivery on MERN stack projects.
 
 I care deeply about clean, maintainable code — not just making things work, but making them easy for the next engineer to understand and extend.
 
